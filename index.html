@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chemia i Medycyna | Profesjonalne Korepetycje</title>
+    <!-- Tailwind CSS (Framework do nowoczesnego wyglądu) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Czcionka Google Fonts (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- NAWIGACJA -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <a href="#" class="text-2xl font-bold text-blue-600">Chem<span class="text-slate-800">Master</span></a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#oferta" class="text-slate-600 hover:text-blue-600 transition">Oferta</a>
+                    <a href="#dlaczego-ja" class="text-slate-600 hover:text-blue-600 transition">Dlaczego ja?</a>
+                    <a href="#o-mnie" class="text-slate-600 hover:text-blue-600 transition">O mnie</a>
+                    <a href="#kontakt" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition font-semibold">Zapisz się</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION (Sekcja Główna) -->
+    <section class="gradient-bg pt-32 pb-20 text-white min-h-[80vh] flex items-center">
+        <div class="max-w-6xl mx-auto px-4 text-center md:text-left grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
+                    Zrozum chemię. <br>Osiągnij swój cel.
+                </h1>
+                <p class="text-lg md:text-xl text-blue-100 mb-8">
+                    Profesjonalne przygotowanie do matury rozszerzonej z chemii, egzaminów wstępnych na kierunki medyczne oraz wsparcie w egzaminach zawodowych.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#kontakt" class="bg-white text-blue-600 font-bold px-8 py-4 rounded-xl shadow-lg hover:bg-slate-50 transition text-center">
+                        Umów bezpłatną konsultację
+                    </a>
+                    <a href="#oferta" class="border-2 border-white/30 hover:border-white text-white font-bold px-8 py-4 rounded-xl transition text-center">
+                        Sprawdź ofertę
+                    </a>
+                </div>
+            </div>
+            <div class="hidden md:block">
+                <!-- Tu możesz wstawić swoje zdjęcie lub grafikę. Na razie jest to estetyczny "placeholder" -->
+                <div class="bg-white/10 p-2 rounded-2xl backdrop-blur-sm border border-white/20 shadow-2xl">
+                    <img src="logo.png" alt="Chemia naukowa" class="rounded-xl w-full object-cover h-96 opacity-90">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OFERTA -->
+    <section id="oferta" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-slate-800 mb-4">W czym mogę Ci pomóc?</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto rounded"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Karta 1 -->
+                <div class="bg-slate-50 p-8 rounded-2xl shadow-sm hover:shadow-xl transition border border-slate-100">
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center text-2xl mb-6">🔬</div>
+                    <h3 class="text-xl font-bold mb-3">Matura z Chemii</h3>
+                    <p class="text-slate-600 mb-4">Kompleksowe przygotowanie do matury na poziomie rozszerzonym. Nauka schematów zadań CKE, arkusze maturalne i trudna chemia organiczna tłumaczona ludzkim językiem.</p>
+                </div>
+                
+                <!-- Karta 2 -->
+                <div class="bg-slate-50 p-8 rounded-2xl shadow-sm hover:shadow-xl transition border border-slate-100 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">Bestseller</div>
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center text-2xl mb-6">🩺</div>
+                    <h3 class="text-xl font-bold mb-3">Kierunki Medyczne</h3>
+                    <p class="text-slate-600 mb-4">Wsparcie dla studentów medycyny, stomatologii i farmacji. Chemia ogólna, analityczna, organiczna oraz biochemia. Przygotowanie do kolokwiów i egzaminów końcowych.</p>
+                </div>
+
+                <!-- Karta 3 -->
+                <div class="bg-slate-50 p-8 rounded-2xl shadow-sm hover:shadow-xl transition border border-slate-100">
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center text-2xl mb-6">💼</div>
+                    <h3 class="text-xl font-bold mb-3">Egzaminy Zawodowe</h3>
+                    <p class="text-slate-600 mb-4">Szkolenia i pomoc dla laborantów, analityków medycznych, farmaceutów oraz inżynierów chemii. Powtórka materiału ściśle dopasowana do wymogów rynkowych i zawodowych.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DLACZEGO JA -->
+    <section id="dlaczego-ja" class="py-20 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold text-slate-800 mb-6">Nauka, która przynosi <span class="text-blue-600">rezultaty</span></h2>
+                    <p class="text-slate-600 text-lg mb-8">Nie tracimy czasu na wkuwanie na pamięć. Moja metoda opiera się na zrozumieniu procesów chemicznych i ciągłym treningu na zadaniach egzaminacyjnych.</p>
+                    
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="text-blue-600 mr-3 text-xl">✓</span>
+                            <span class="text-slate-700"><strong>Autorskie materiały:</strong> Dostęp do bazy notatek, skryptów i tysięcy wyselekcjonowanych zadań.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-blue-600 mr-3 text-xl">✓</span>
+                            <span class="text-slate-700"><strong>Praktyka ponad teorię:</strong> 80% czasu zajęć to rozwiązywanie zadań pod okiem nauczyciela.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-blue-600 mr-3 text-xl">✓</span>
+                            <span class="text-slate-700"><strong>Stały kontakt:</strong> Możliwość zadawania pytań i konsultacji poza wyznaczonymi godzinami zajęć.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-white p-6 rounded-2xl shadow text-center">
+                        <div class="text-4xl font-bold text-blue-600 mb-2">95%</div>
+                        <div class="text-sm text-slate-500 font-medium uppercase">Zdawalność na <br>kierunki medyczne</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow text-center mt-8">
+                        <div class="text-4xl font-bold text-blue-600 mb-2">150+</div>
+                        <div class="text-sm text-slate-500 font-medium uppercase">Zadowolonych <br>uczniów</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow text-center -mt-8">
+                        <div class="text-4xl font-bold text-blue-600 mb-2">8</div>
+                        <div class="text-sm text-slate-500 font-medium uppercase">Lat <br>doświadczenia</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow text-center">
+                        <div class="text-4xl font-bold text-blue-600 mb-2">Top 5%</div>
+                        <div class="text-sm text-slate-500 font-medium uppercase">Wyników z <br>matury</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- O MNIE -->
+    <section id="o-mnie" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-slate-800 mb-8">Kto będzie Cię uczył?</h2>
+            <!-- Miejsce na okrągłe zdjęcie -->
+            <div class="w-32 h-32 mx-auto bg-slate-200 rounded-full mb-6 border-4 border-blue-50 flex items-center justify-center text-4xl shadow-md overflow-hidden"><img src="teacher.png"></img>
+                <!-- Zmień ten znak na tag <img src="..."> ze swoim zdjęciem -->
+            </div>
+            <h3 class="text-2xl font-semibold mb-2">Katarzyna Mądry-Wądołowska</h3>
+            <p class="text-blue-600 font-medium mb-6">Ekspert ds. edukacji chemicznej | Wykładowca</p>
+            <p class="text-slate-600 text-lg leading-relaxed">
+                Jestem absolwentem Chemii Uniwersytetu Adama Mickiewicza w Poznaniu, z wieloletnim doświadczeniem w pracy akademickiej i laboratoryjnej. Przez ostatnie lata pomogłem dziesiątkom osób dostać się na wymarzone studia lekarskie oraz zdać trudne egzaminy na uczelniach wyższych. Pasjonuje mnie pokazywanie, że chemia to nie zbiór dziwnych wzorów, ale logiczny mechanizm, który można w pełni zrozumieć.
+            </p>
+        </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section id="kontakt" class="py-20 gradient-bg text-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">Zacznijmy współpracę</h2>
+                <p class="text-blue-100">Zostaw wiadomość, a ja oddzwonię, by ustalić szczegóły i plan Twojej nauki.</p>
+            </div>
+            
+            <div class="bg-white rounded-2xl p-8 shadow-2xl text-slate-800">
+                <form class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Imię i nazwisko</label>
+                            <input type="text" class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition" placeholder="Jan Kowalski">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Email lub telefon</label>
+                            <input type="text" class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition" placeholder="Twój kontakt">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">W czym mogę pomóc?</label>
+                        <select class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition">
+                            <option>Przygotowanie do matury z chemii</option>
+                            <option>Chemia na studiach medycznych</option>
+                            <option>Egzamin zawodowy</option>
+                            <option>Inne / Bieżąca nauka</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">Krótka wiadomość (opcjonalnie)</label>
+                        <textarea rows="4" class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition" placeholder="Napisz krótko na jakim jesteś etapie..."></textarea>
+                    </div>
+                    <button type="button" class="w-full bg-blue-600 text-white font-bold text-lg py-4 rounded-xl shadow-lg hover:bg-blue-700 hover:shadow-xl transition-all duration-200">
+                        Wyślij zgłoszenie
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- STOPKA -->
+    <footer class="bg-slate-900 text-slate-400 py-8 text-center text-sm">
+        <div class="max-w-6xl mx-auto px-4">
+            <p>&copy; 2026 ChemMaster. Wszystkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
